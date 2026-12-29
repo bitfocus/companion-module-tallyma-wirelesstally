@@ -1,0 +1,39 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "tallyma-wirelesstally",
+	"name": "tallyma-wirelesstally",
+	"shortname": "Wireless Tally",
+	"description": "Controls Tally-MA wireless tally lights",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-tallyma-wirelesstally.git",
+	"bugs": "https://github.com/bitfocus/companion-module-tallyma-wirelesstally/issues",
+	"maintainers": [
+		{
+			"name": "João Lima"
+		},
+		{
+			"name": "Andreas H. Thomsen",
+			"email": "mc-hauge@hotmail.com"
+		},
+		{
+			"name": "Andrew Broughton",
+			"email": "andy@checkcheckonetwo.com"
+		},
+		{
+			"name": "John A Knight Jr",
+			"email": "istnv@ayesti.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Tally-MA",
+	"products": ["Wireless Tally"],
+	"keywords": ["Tally", "Wireless"]
+}
